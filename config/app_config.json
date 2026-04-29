@@ -1,0 +1,19 @@
+{
+	"app_id": "EPM_IPOWER_PCIA_UI",
+	"sf_database": "PROD_EPMSS",
+	"sf_schema": "SELFSERVICE",
+	"sf_output_table": "EPM_IPOWER_PCIA_C",
+	"title" : "PCIA",
+	"workstream" : "PCIA",
+	"version" : "v2025.06.10 (Alpha)",
+	"layout" : "wide",
+	"purpose" : "PCIA Reporting.",
+	"process_owner_group" : "Portfolio Reporting",
+    	"process_owner_name" : ["Tasha"],
+    	"process_backup_group" : "Portfolio Reporting",
+    	"process_backup_name" : ["Name 1", "Optional Name 2"],
+    	"streamlit_creator_group" : "Systems & Analytics",
+    	"streamlit_creator_name" : ["George Ekladious"],
+    	"snowflake_query_group" : "Systems & Analytics",
+    	"snowflake_query_name" : ["Justin", "George"]
+}

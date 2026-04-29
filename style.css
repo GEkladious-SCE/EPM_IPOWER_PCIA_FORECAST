@@ -1,0 +1,25 @@
+/* Main app styling*/
+.stApp{  
+    background-color: #101820;
+    color:#ffffff;  /*font color = white*/
+    padding:20px;
+}  
+
+p {
+        margin-bottom: 5px; /* Adjust this value to reduce spacing */
+    }
+
+
+/* Sidebar styling */  
+[data-testid="stSidebar"]{  
+    background-color: #090e13;
+    color: #ffffff;  
+} 
+
+
+
+
+
+
+
+  

@@ -1,0 +1,12 @@
+{
+	"Intermediate View Name A" : {
+		"Data Source" : "PROD_EPMSS.SELFSERVICE_V.EPM_IPOWER_VAMO_FORECAST_C_VW",
+        	"About": "This tab contains ... (edit this to be representative of intermediate dataset A).",
+        	"Query": "q_intA"
+        },
+	"Intermediate View Name B" : {
+        	"Data Source" : "PROD_EPMSS.SELFSERVICE_V.EPM_IPOWER_VAMO_FORECAST_C_VW",
+        	"About": "This tab contains ... (edit this to be representative of intermediate dataset B).",
+        	"Query": "q_intB"
+        }
+}

@@ -1,0 +1,24 @@
+{
+	"Contract Resource" : {
+        	"Data Source" : "PROD_EPM.CORE_V.EPM_D_CONTRACT_CPRTY_C_VW",
+        	"About": "This tab contains Contract Resource Data",
+        	"Query": "q_contract_resource"
+        },
+"Out of State Contracts" : {
+        	"Data Source" : "PROD_EPM.CORE_V.EPM_D_CONTRACT_CPRTY_C_VW",
+        	"About": "This tab contains Out of State Contracts",
+        	"Query": "q_out_of_state"
+        },
+
+        
+	"Meter" : {
+        	"Data Source" : "PROD_EPM.RAW_V.EPM_END_USER_WREGIS_SERIAL_NUMBER_C_VW",
+        	"About": "This tab contains Meter Data",
+        	"Query": "q_meter"
+        },
+	"Revenue" : {
+        	"Data Source" : "PROD_EPM.RAW_V.EPM_END_AB_TRAN_C_VW",
+        	"About": "This tab contains Revenue Data",
+        	"Query": "q_Revenue"
+        }
+}

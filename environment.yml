@@ -1,0 +1,9 @@
+name: sf_env
+channels:
+  - snowflake
+dependencies:
+  - pandas
+  - numpy
+  - python=3.11.*
+  - snowflake-snowpark-python=
+  - streamlit=

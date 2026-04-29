@@ -1,0 +1,89 @@
+[theme]
+# The preset Streamlit theme that your custom theme inherits from.
+# This can be one of the following: "light" or "dark".
+base="dark"
+
+# Primary accent color.
+primaryColor="#00664F"
+
+# Background color of the app.
+# backgroundColor =
+
+# Background color used for most interactive widgets.
+# secondaryBackgroundColor =
+
+# Color used for almost all text.
+# textColor =
+
+# Color used for all links.
+# linkColor =
+
+# Background color used for code blocks.
+# codeBackgroundColor =
+
+# The font family for all text, except code blocks.
+# font =
+
+# The font family to use for code (monospace) in the sidebar. 
+# codeFont =
+
+# The font family to use for headings.
+# If no heading font is set, Streamlit uses `theme.font` for headings.
+# headingFont =
+
+# The radius used as basis for the corners of most UI elements.
+# baseRadius =
+
+# The color of the border around elements.
+# borderColor =
+
+# Whether to show a border around input widgets.
+# showWidgetBorder =
+
+# Sets the root font size (in pixels) for the app, which determines the
+# overall scale of text and UI elements. The default base font size is 16.
+# baseFontSize =
+
+# Whether to show a vertical separator between the sidebar and the main
+# content area.
+# showSidebarBorder =
+
+[theme.sidebar]
+
+# Primary accent color.
+# primaryColor =
+
+# Background color of the app.
+# backgroundColor =
+
+# Background color used for most interactive widgets.
+# secondaryBackgroundColor =
+
+# Color used for almost all text.
+# textColor =
+
+# Color used for all links.
+# linkColor =
+
+# Background color used for code blocks.
+# codeBackgroundColor =
+
+# The font family for all text, except code blocks. 
+# font =
+
+# The font family to use for code (monospace) in the sidebar. 
+# codeFont =
+
+# The font family to use for headings. 
+# If no heading font is set, Streamlit uses `theme.font` for headings.
+# headingFont =
+
+# The radius used as basis for the corners of most UI elements. 
+# baseRadius =
+
+# The color of the border around elements.
+# borderColor =
+
+# Whether to show a border around input widgets.
+
+# showWidgetBorder =
